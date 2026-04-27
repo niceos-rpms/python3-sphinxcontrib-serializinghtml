@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "sphinxcontrib_serializinghtml-2.0.0.tar.gz",
+      "gost12": "64ea01dd7e80868c82efc93d6b7612095774b1a37698c57f691344f943b3b4b3",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "sphinxcontrib_serializinghtml-2.0.0.tar.gz",
+      "remote_url": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib_serializinghtml/sphinxcontrib_serializinghtml-2.0.0.tar.gz",
+      "sha256": "e9d912827f872c029017a53f0ef2180b327c3f7fd23c87229f7a8e8b70031d4d",
+      "size": 16080,
+      "token": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib_serializinghtml/sphinxcontrib_serializinghtml-2.0.0.tar.gz",
+      "wanted": "sphinxcontrib_serializinghtml-2.0.0.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "python3-sphinxcontrib-serializinghtml",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.0.0-1",
+    "name": "python3-sphinxcontrib-serializinghtml",
+    "release": "1",
+    "version": "2.0.0"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "python3-sphinxcontrib-serializinghtml.spec",
+    "gost12": "4efd6b164de66834b98c37fa140845023c879865d36fc67783c205280037b7f4",
+    "preprocessed_sha256": "06db26fca18abd8a25e47b848d3e8df82215e626e62db1b451b125680d192ffb",
+    "sha256": "43680f3d614f7a839c241b59f3c56d0c08a555ab45292e23e6a415016ad6fd83"
+  }
+}

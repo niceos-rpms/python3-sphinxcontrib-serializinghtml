@@ -1,0 +1,134 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/sphinxcontrib-serializinghtml"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-sphinxcontrib-serializinghtml",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-sphinxcontrib-serializinghtml"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "43680f3d614f7a839c241b59f3c56d0c08a555ab45292e23e6a415016ad6fd83"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d80cf1f56c2275705ef8cba5dc6367d4a5a53750817aaaa7ffcacd6bd945001f"
+        }
+      ],
+      "purl": "pkg:rpm/python3-sphinxcontrib-serializinghtml@2.0.0-1",
+      "type": "library",
+      "version": "2.0.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "e9d912827f872c029017a53f0ef2180b327c3f7fd23c87229f7a8e8b70031d4d"
+        }
+      ],
+      "name": "sphinxcontrib_serializinghtml-2.0.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib_serializinghtml/sphinxcontrib_serializinghtml-2.0.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "sphinxcontrib_serializinghtml-2.0.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "name": "sphinxcontrib-serializinghtml",
+      "properties": [
+        {
+          "name": "niceos:shadow_of_rpm",
+          "value": "python3-sphinxcontrib-serializinghtml"
+        },
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-sphinxcontrib-serializinghtml"
+        }
+      ],
+      "purl": "pkg:pypi/sphinxcontrib-serializinghtml@2.0.0",
+      "type": "library",
+      "version": "2.0.0"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://pypi.org/project/sphinxcontrib-serializinghtml"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "python3-sphinxcontrib-serializinghtml",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "python3-sphinxcontrib-serializinghtml"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.0.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "43680f3d614f7a839c241b59f3c56d0c08a555ab45292e23e6a415016ad6fd83"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "d80cf1f56c2275705ef8cba5dc6367d4a5a53750817aaaa7ffcacd6bd945001f"
+        }
+      ],
+      "purl": "pkg:rpm/python3-sphinxcontrib-serializinghtml@2.0.0-1",
+      "type": "library",
+      "version": "2.0.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

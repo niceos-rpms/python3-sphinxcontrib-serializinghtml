@@ -1,0 +1,103 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:python3-sphinxcontrib-serializinghtml:python3-sphinxcontrib-serializinghtml:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "python3-devel",
+      "python3-setuptools"
+    ],
+    "Provides": [
+      "python%{python3_version}dist(sphinxcontrib-serializinghtml)"
+    ],
+    "Requires": [
+      "python3"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_pypi": "pkg:pypi/sphinxcontrib-serializinghtml@2.0.0",
+    "purl_rpm": "pkg:rpm/python3-sphinxcontrib-serializinghtml@2.0.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": true,
+      "name": "sphinxcontrib-serializinghtml",
+      "version": "2.0.0"
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "d80cf1f56c2275705ef8cba5dc6367d4a5a53750817aaaa7ffcacd6bd945001f",
+  "metadata_format": 2,
+  "package_dir": "python3-sphinxcontrib-serializinghtml",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/python3-sphinxcontrib-serializinghtml.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "sphinxcontrib_serializinghtml-2.0.0.tar.gz",
+        "gost12": "64ea01dd7e80868c82efc93d6b7612095774b1a37698c57f691344f943b3b4b3",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "sphinxcontrib_serializinghtml-2.0.0.tar.gz",
+        "remote_url": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib_serializinghtml/sphinxcontrib_serializinghtml-2.0.0.tar.gz",
+        "sha256": "e9d912827f872c029017a53f0ef2180b327c3f7fd23c87229f7a8e8b70031d4d",
+        "size": 16080,
+        "token": "https://files.pythonhosted.org/packages/source/s/sphinxcontrib_serializinghtml/sphinxcontrib_serializinghtml-2.0.0.tar.gz",
+        "wanted": "sphinxcontrib_serializinghtml-2.0.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "2.0.0-1",
+    "gost12": "4efd6b164de66834b98c37fa140845023c879865d36fc67783c205280037b7f4",
+    "license": "MIT",
+    "name_tag": "python3-sphinxcontrib-serializinghtml",
+    "preprocessed_sha256": "06db26fca18abd8a25e47b848d3e8df82215e626e62db1b451b125680d192ffb",
+    "release": "1",
+    "sha256": "43680f3d614f7a839c241b59f3c56d0c08a555ab45292e23e6a415016ad6fd83",
+    "summary": "A Sphinx extension that provides serialization of HTML documents",
+    "url": "https://pypi.org/project/sphinxcontrib-serializinghtml",
+    "version": "2.0.0"
+  },
+  "upstream_hints": {
+    "github": [],
+    "gitlab": [],
+    "hosts": [
+      "files.pythonhosted.org",
+      "pypi.org"
+    ]
+  }
+}
